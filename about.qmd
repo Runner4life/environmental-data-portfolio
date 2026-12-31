@@ -1,19 +1,69 @@
+
 ---
-title: "about"
-editor: visual
+title: "Environmental Data Analytics Portfolio"
+format: html
 ---
 
-# About Me
+# Brandon Bishop
 
-My name is Brandon Bishop, and I am building skills in environmental data analytics with a focus on water quality, environmental interpretation, and applied statistical analysis in R. My academic background is in environmental science, and my current work is focused on developing practical data analysis skills that can be applied to environmental datasets and real-world resource issues.
+Welcome to my environmental data analytics portfolio. This site highlights selected projects involving environmental monitoring, water quality, air quality, statistical analysis, and scientific visualization.
 
-This portfolio highlights selected projects that demonstrate data cleaning, statistical analysis, visualization, and reproducible workflow organization. My interests include water quality, environmental monitoring, and using data to better understand environmental conditions and support decision-making.
+My work focuses on using R, statistical methods, and publicly available environmental datasets to investigate environmental patterns and communicate data-driven findings.
 
-## Skills and Interests
+## Featured Projects
 
--   Environmental data analysis
--   Water quality interpretation
--   Statistical testing in R
--   Data visualization
--   Reproducible project organization
--   Applied environmental science
+### 1. Virginia Stream Water Quality Analysis Using R
+
+This project analyzes Virginia stream water quality data with a focus on nitrate concentrations. It includes data cleaning, descriptive statistics, analysis of variance (ANOVA), chi-square analysis, and professional visualizations created in R.
+
+**Skills demonstrated:** Data cleaning, statistical testing, environmental data interpretation, and visualization.
+
+[View the Virginia Stream Water Quality Project](README.html)
+
+---
+
+### 2. Ambient Lead Monitoring Near Radford Army Ammunition Plant (2017–2023)
+
+This research project examines publicly available EPA ambient lead monitoring observations collected near Radford Army Ammunition Plant in Montgomery County, Virginia.
+
+Using R, I analyzed two monitoring Points of Contact (POCs), evaluated measurement agreement, investigated annual and seasonal concentration patterns, and conducted temporal trend and sensitivity analyses.
+
+The project includes 239 paired sampling dates, statistical comparisons, Bland–Altman analysis, Mann–Kendall trend testing, publication-quality figures, and a comprehensive Quarto research report.
+
+**Selected findings:**
+
+- Strong positive correlation between monitoring series (Pearson r ≈ 0.954).
+- Mean paired difference of approximately +0.000029 µg/m³.
+- No statistically significant annual monotonic trends identified.
+- Investigation of an influential October 2023 observation through sensitivity analysis.
+
+**Skills demonstrated:** EPA environmental data acquisition, R programming, quality assurance, statistical analysis, trend analysis, sensitivity analysis, and scientific reporting.
+
+**Explore the research:**
+
+- [View the Complete Research Report](https://runner4life.github.io/raap-lead-air-quality-research/RAAP_Lead_Research_Report.html)
+- [View the Interactive Research Homepage](https://runner4life.github.io/raap-lead-air-quality-research/)
+- [View the GitHub Repository and R Scripts](https://github.com/Runner4life/raap-lead-air-quality-research)
+
+---
+
+## Skills Featured
+
+- R and RStudio
+- Environmental data analysis
+- Water quality and air quality monitoring data
+- Data cleaning and wrangling
+- Descriptive and inferential statistics
+- ANOVA and chi-square testing
+- Correlation and agreement analysis
+- Mann–Kendall trend testing and Sen's slope
+- Data visualization using ggplot2
+- EPA Air Quality System (AQS) data
+- Reproducible research and scientific reporting
+- Quarto and GitHub Pages
+
+## About This Portfolio
+
+This portfolio documents my continued development in environmental data analytics through independent research, academic projects, and applied statistical analysis.
+
+Projects are developed using reproducible workflows, documented methodologies, and publicly available environmental datasets wherever possible.
