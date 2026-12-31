@@ -100,9 +100,9 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Home",
+    "title": "Environmental Data Analytics Portfolio",
     "section": "",
-    "text": "Welcome to my environmental data analytics portfolio. This site highlights selected R-based projects focused on water quality analysis, environmental data interpretation, and scientific visualization.\n\n\n\n\nThis project analyzes Virginia stream water quality data with a focus on nitrate concentrations. It includes data cleaning, descriptive statistics, ANOVA, chi-square analysis, and professional visualizations created in R.\nView the project\n\n\n\n\n\nData cleaning and wrangling in R\nEnvironmental data analysis\nStatistical testing\nData visualization\nReproducible project organization"
+    "text": "Welcome to my environmental data analytics portfolio. This site highlights selected projects involving environmental monitoring, water quality, air quality, statistical analysis, and scientific visualization.\nMy work focuses on using R, statistical methods, and publicly available environmental datasets to investigate environmental patterns and communicate data-driven findings.\n\n\n\n\nThis project analyzes Virginia stream water quality data with a focus on nitrate concentrations. It includes data cleaning, descriptive statistics, analysis of variance (ANOVA), chi-square analysis, and professional visualizations created in R.\nSkills demonstrated: Data cleaning, statistical testing, environmental data interpretation, and visualization.\nView the Virginia Stream Water Quality Project\n\n\n\n\nThis research project examines publicly available EPA ambient lead monitoring observations collected near Radford Army Ammunition Plant in Montgomery County, Virginia.\nUsing R, I analyzed two monitoring Points of Contact (POCs), evaluated measurement agreement, investigated annual and seasonal concentration patterns, and conducted temporal trend and sensitivity analyses.\nThe project includes 239 paired sampling dates, statistical comparisons, Bland–Altman analysis, Mann–Kendall trend testing, publication-quality figures, and a comprehensive Quarto research report.\nSelected findings:\n\nStrong positive correlation between monitoring series (Pearson r ≈ 0.954).\nMean paired difference of approximately +0.000029 µg/m³.\nNo statistically significant annual monotonic trends identified.\nInvestigation of an influential October 2023 observation through sensitivity analysis.\n\nSkills demonstrated: EPA environmental data acquisition, R programming, quality assurance, statistical analysis, trend analysis, sensitivity analysis, and scientific reporting.\nExplore the research:\n\nView the Complete Research Report\nView the Interactive Research Homepage\nView the GitHub Repository and R Scripts\n\n\n\n\n\n\n\nR and RStudio\nEnvironmental data analysis\nWater quality and air quality monitoring data\nData cleaning and wrangling\nDescriptive and inferential statistics\nANOVA and chi-square testing\nCorrelation and agreement analysis\nMann–Kendall trend testing and Sen’s slope\nData visualization using ggplot2\nEPA Air Quality System (AQS) data\nReproducible research and scientific reporting\nQuarto and GitHub Pages\n\n\n\n\nThis portfolio documents my continued development in environmental data analytics through independent research, academic projects, and applied statistical analysis.\nProjects are developed using reproducible workflows, documented methodologies, and publicly available environmental datasets wherever possible."
   },
   {
     "objectID": "index.html#featured-project",
@@ -114,8 +114,22 @@
   {
     "objectID": "index.html#skills-featured",
     "href": "index.html#skills-featured",
-    "title": "Home",
+    "title": "Environmental Data Analytics Portfolio",
     "section": "",
-    "text": "Data cleaning and wrangling in R\nEnvironmental data analysis\nStatistical testing\nData visualization\nReproducible project organization"
+    "text": "R and RStudio\nEnvironmental data analysis\nWater quality and air quality monitoring data\nData cleaning and wrangling\nDescriptive and inferential statistics\nANOVA and chi-square testing\nCorrelation and agreement analysis\nMann–Kendall trend testing and Sen’s slope\nData visualization using ggplot2\nEPA Air Quality System (AQS) data\nReproducible research and scientific reporting\nQuarto and GitHub Pages"
+  },
+  {
+    "objectID": "index.html#featured-projects",
+    "href": "index.html#featured-projects",
+    "title": "Environmental Data Analytics Portfolio",
+    "section": "",
+    "text": "This project analyzes Virginia stream water quality data with a focus on nitrate concentrations. It includes data cleaning, descriptive statistics, analysis of variance (ANOVA), chi-square analysis, and professional visualizations created in R.\nSkills demonstrated: Data cleaning, statistical testing, environmental data interpretation, and visualization.\nView the Virginia Stream Water Quality Project\n\n\n\n\nThis research project examines publicly available EPA ambient lead monitoring observations collected near Radford Army Ammunition Plant in Montgomery County, Virginia.\nUsing R, I analyzed two monitoring Points of Contact (POCs), evaluated measurement agreement, investigated annual and seasonal concentration patterns, and conducted temporal trend and sensitivity analyses.\nThe project includes 239 paired sampling dates, statistical comparisons, Bland–Altman analysis, Mann–Kendall trend testing, publication-quality figures, and a comprehensive Quarto research report.\nSelected findings:\n\nStrong positive correlation between monitoring series (Pearson r ≈ 0.954).\nMean paired difference of approximately +0.000029 µg/m³.\nNo statistically significant annual monotonic trends identified.\nInvestigation of an influential October 2023 observation through sensitivity analysis.\n\nSkills demonstrated: EPA environmental data acquisition, R programming, quality assurance, statistical analysis, trend analysis, sensitivity analysis, and scientific reporting.\nExplore the research:\n\nView the Complete Research Report\nView the Interactive Research Homepage\nView the GitHub Repository and R Scripts"
+  },
+  {
+    "objectID": "index.html#about-this-portfolio",
+    "href": "index.html#about-this-portfolio",
+    "title": "Environmental Data Analytics Portfolio",
+    "section": "",
+    "text": "This portfolio documents my continued development in environmental data analytics through independent research, academic projects, and applied statistical analysis.\nProjects are developed using reproducible workflows, documented methodologies, and publicly available environmental datasets wherever possible."
   }
 ]
