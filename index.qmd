@@ -1,4 +1,3 @@
-
 ---
 title: "Environmental Data Analytics Portfolio"
 format: html
@@ -20,7 +19,7 @@ This project analyzes Virginia stream water quality data with a focus on nitrate
 
 [View the Virginia Stream Water Quality Project](README.html)
 
----
+------------------------------------------------------------------------
 
 ### 2. Ambient Lead Monitoring Near Radford Army Ammunition Plant (2017â€“2023)
 
@@ -45,7 +44,7 @@ The project includes 239 paired sampling dates, statistical comparisons, Blandâ€
 - [View the Interactive Research Homepage](https://runner4life.github.io/raap-lead-air-quality-research/)
 - [View the GitHub Repository and R Scripts](https://github.com/Runner4life/raap-lead-air-quality-research)
 
----
+------------------------------------------------------------------------
 
 ## Skills Featured
 
