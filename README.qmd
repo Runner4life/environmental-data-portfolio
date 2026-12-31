@@ -10,6 +10,10 @@ title: "Virginia Stream Water Quality Analysis Using R"
 format: html
 ---
 
+```         
+<style> .figure-img {   width: 100% !important;   max-width: 500px !important;   height: auto !important;   display: block;   margin: 20px auto; } </style>
+```
+
 ## Overview
 
 This project analyzes Virginia stream water quality data in R, with a primary focus on nitrate concentrations. The completed analysis examined whether nitrate concentrations differed across latitude zones, whether nitrate category distribution was associated with latitude zone, and how nitrate concentrations varied spatially across monitoring locations.
@@ -66,10 +70,6 @@ R, RStudio, tidyverse, readr, janitor, here, lubridate, ggplot2, emmeans, writex
 
 ## Figures
 
-![](figures/figure_1_nitrate_histogram.png)
-
-![](figures/figure_2_nitrate_by_latitude_zone.png)
-
-![](figures/figure_3_nitrate_group_by_latitude_zone.png)
-
-![](figures/figure_4_spatial_nitrate_pattern.png)
+```         
+## Figures  ![Distribution of nitrate concentrations](figure_1_nitrate_histogram.png){width=600px}  ![Nitrate by latitude zone](figure_2_nitrate_by_latitude_zone.png){width=600px}  ![Nitrate group by latitude zone](figure_3_nitrate_group_by_latitude_zone.png){width=600px}  ![Spatial nitrate pattern](figure_4_spatial_nitrate_pattern.png){width=600px}
+```
