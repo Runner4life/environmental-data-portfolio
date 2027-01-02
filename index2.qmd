@@ -1,0 +1,323 @@
+---
+title: "Global Ocean Warming and Arctic Sea Ice Decline"
+subtitle: "A Historical and Satellite-Era Statistical Analysis (1850–2025)"
+author: "Brandon Bishop"
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-fold: true
+    embed-resources: true
+---
+
+## Abstract
+
+This study investigates long-term changes in global ocean surface temperatures and Arctic sea ice extent using publicly available environmental datasets from the National Oceanic and Atmospheric Administration (NOAA) and the National Snow and Ice Data Center (NSIDC). The analysis incorporates 176 annual ocean temperature observations from 1850 to 2025, 168 historical September sea ice extent observations from 1850 to 2017, and 47 modern satellite-era September sea ice extent observations from 1979 to 2025.
+
+Statistical methods include descriptive statistics, linear and quadratic regression, Pearson correlation, detrended correlation, historical period comparisons, and regression models with Newey-West heteroskedasticity and autocorrelation consistent standard errors.
+
+Results indicate an overall global ocean warming rate of 0.0394°C per decade between 1850 and 2025, increasing to 0.132°C per decade during 1979–2025. Historical September Arctic sea ice extent declined by approximately 32.3% between the 1850–1879 and 1988–2017 averaging periods. Analysis of the modern satellite-era record indicates a decline of approximately 761,000 km² per decade.
+
+Although the original satellite-era correlation between global ocean temperatures and Arctic sea ice extent was strongly negative (r = -0.775), the relationship was not statistically significant after controlling for linear temporal trends and accounting for autocorrelation. These results demonstrate the importance of considering temporal dependence and methodological differences when analyzing long-term climate records.
+
+**Keywords:** Climate change, ocean warming, Arctic sea ice, environmental data analytics, time series analysis, R programming.
+
+## Introduction
+
+Ocean temperatures and Arctic sea ice coverage are important indicators of changes in the Earth's climate system. Long-term environmental monitoring provides opportunities to investigate historical variability, identify persistent trends, and evaluate differences between historical and recent climate conditions.
+
+This research examines global annual ocean surface temperature anomalies and September Arctic sea ice extent using observational and reconstructed datasets spanning the mid-19th century through 2025.
+
+By incorporating both historical and satellite-era observations, this study investigates long-term changes while evaluating the comparability of sea ice records produced through different observation and processing methods.
+
+## Research Objectives
+
+The primary objectives of this study are to:
+
+- Quantify global ocean warming between 1850 and 2025.
+- Investigate historical changes in September Arctic sea ice extent.
+- Compare historical and modern climate trend rates.
+- Evaluate evidence of accelerating ocean warming.
+- Examine relationships between ocean temperatures and Arctic sea ice extent.
+- Assess agreement between reconstructed and satellite-era sea ice records.
+- Account for shared temporal trends and residual autocorrelation.
+
+## Research Hypotheses
+
+**Null hypothesis (H₀):** Global ocean temperature anomalies and September Arctic sea ice extent do not exhibit a statistically significant association.
+
+**Alternative hypothesis (H₁):** Global ocean temperature anomalies and September Arctic sea ice extent exhibit a statistically significant negative association.
+
+A secondary analysis evaluates whether the estimated rates of ocean warming and sea ice decline differ between the pre-1979 and modern observational periods.
+
+## Data Sources
+
+Three primary environmental datasets were used.
+
+| Dataset                            | Source                   | Study period |
+|------------------------|------------------------|------------------------|
+| Global ocean temperature anomalies | NOAA Climate at a Glance | 1850–2025    |
+| Historical Arctic sea ice          | NSIDC G10010, Version 2  | 1850–2017    |
+| Modern Arctic sea ice              | NSIDC G02135, Version 4  | 1979–2025    |
+
+### Global Ocean Temperatures
+
+Annual global ocean surface temperature anomalies were obtained from NOAA's Climate at a Glance global time series. Temperature anomalies are expressed in degrees Celsius relative to the 1901–2000 reference period (National Centers for Environmental Information \[NCEI\], n.d.).
+
+### Historical Arctic Sea Ice
+
+Historical sea ice extent and area observations were obtained from the Gridded Monthly Sea Ice Extent and Concentration dataset, Version 2. The dataset incorporates historical observations and satellite-derived measurements. The historical values used in this study represent sea ice conditions on September 15 of each year (Walsh et al., 2019).
+
+### Modern Satellite-Era Arctic Sea Ice
+
+Modern September monthly-average sea ice extent and area observations were obtained from the NSIDC Sea Ice Index, Version 4, covering 1979–2025 (Fetterer et al., 2025).
+
+Sea ice extent and area were standardized to millions of square kilometers.
+
+## Methodology
+
+### Data Preparation
+
+All datasets were imported, cleaned, and analyzed using R. Data preparation included:
+
+- Removing metadata and non-observational records.
+- Converting historical year and day-of-year identifiers into calendar dates.
+- Standardizing measurement units.
+- Selecting September sea ice observations.
+- Merging temperature and sea ice records by year.
+- Evaluating missing observations and duplicate records.
+- Creating historical period and decade classifications.
+
+The cleaned datasets contained no missing years, and the merged historical and satellite-era datasets contained no missing values or duplicate years.
+
+### Statistical Analysis
+
+The statistical analysis incorporated:
+
+- Descriptive statistics.
+- Ordinary least squares linear regression.
+- Quadratic regression.
+- Pearson correlation.
+- Detrended correlation.
+- Time-adjusted multiple regression.
+- Historical period and 30-year average comparisons.
+- Newey-West autocorrelation-adjusted standard errors.
+- Interaction models comparing pre-1979 and modern trend rates.
+
+A significance level of 0.05 was used.
+
+Newey-West standard errors were calculated using a lag of three years to account for heteroskedasticity and temporal autocorrelation.
+
+The year 1979 was selected as a predefined comparison boundary associated with the modern satellite observation era rather than as an independently identified climate change point.
+
+## Results
+
+### Long-Term Global Ocean Warming
+
+Global ocean temperature anomalies exhibited significant warming across the complete 1850–2025 observational record.
+
+The estimated overall warming rate was 0.0394°C per decade (p = 1.49 × 10⁻⁹). The warming rate during 1979–2025 was substantially higher at 0.132°C per decade (p = 3.53 × 10⁻¹²).
+
+![Global ocean temperature anomalies from 1850 to 2025. The white line represents a centered 15-year moving average.](results/figures/07_historical_ocean_warming.png){fig-align="center" width="100%"}
+
+### Historical Arctic Sea Ice Decline
+
+Historical September Arctic sea ice extent declined significantly between 1850 and 2017, with an overall rate of approximately 198,000 km² per decade (p = 1.77 × 10⁻¹²).
+
+The decline was particularly pronounced during 1979–2017, when the historical reconstruction indicated a loss of approximately 931,000 km² per decade.
+
+![Historical and modern Arctic sea ice extent records. The datasets are displayed separately because of methodological differences.](results/figures/08_historical_arctic_sea_ice.png){fig-align="center" width="100%"}
+
+### Historical and Modern Dataset Comparison
+
+The historical and modern sea ice products contained 39 overlapping annual observations from 1979 to 2017.
+
+| Statistical measure     |            Result |
+|-------------------------|------------------:|
+| Mean historical extent  |  6.57 million km² |
+| Mean modern extent      |  6.14 million km² |
+| Mean difference         | 0.423 million km² |
+| Mean absolute error     | 0.423 million km² |
+| Root mean squared error | 0.458 million km² |
+| Pearson correlation     |             0.994 |
+
+The two datasets demonstrate strong agreement in year-to-year variability. However, differences in absolute extent and estimated trend rates indicate that the records should not be treated as directly interchangeable.
+
+Consequently, the historical and modern sea ice records were retained as separate time series rather than combined into a single continuous dataset.
+
+![Comparison of overlapping historical and modern sea ice observations.](results/figures/09_sea_ice_dataset_comparison.png){fig-align="center" width="100%"}
+
+### Historical Climate Trend Rates
+
+#### Ocean Temperature Trends
+
+| Period    | Trend (°C per decade) | Adjusted p-value |
+|-----------|----------------------:|-----------------:|
+| 1850–1899 |               -0.0308 |          0.00137 |
+| 1900–1949 |               +0.0727 |         0.000361 |
+| 1950–1978 |               +0.0350 |           0.0352 |
+| 1979–2025 |                +0.132 |     3.53 × 10⁻¹² |
+| 1850–2025 |               +0.0394 |      1.49 × 10⁻⁹ |
+
+#### Historical Sea Ice Extent Trends
+
+| Period    | Trend (million km² per decade) | Adjusted p-value |
+|-----------|-------------------------------:|-----------------:|
+| 1850–1899 |                       -0.00319 |            0.938 |
+| 1900–1949 |                         -0.268 |        0.0000202 |
+| 1950–1978 |                         +0.148 |            0.322 |
+| 1979–2017 |                         -0.931 |     1.10 × 10⁻¹² |
+| 1850–2017 |                         -0.198 |     1.77 × 10⁻¹² |
+
+Interaction models identified statistically significant differences between pre-1979 and modern warming and sea ice decline rates.
+
+The fitted historical sea ice loss rate increased from approximately 108,700 km² per decade before 1979 to 931,200 km² per decade during 1979–2017, representing an approximately 8.6-fold difference in estimated decline rates.
+
+![Historical climate trend rates with HAC-adjusted 95% confidence intervals.](results/figures/10_historical_climate_trend_rates.png){fig-align="center" width="100%"}
+
+### Historical 30-Year Climate Comparisons
+
+Comparison of early and recent 30-year averages reduces the influence of individual anomalous years.
+
+| Variable                       |        1850–1879 |        1988–2017 |
+|--------------------------------|-----------------:|-----------------:|
+| Mean ocean temperature anomaly |         -0.006°C |         +0.427°C |
+| Mean Arctic sea ice extent     | 9.17 million km² | 6.21 million km² |
+| Mean Arctic sea ice area       | 6.94 million km² | 5.33 million km² |
+
+The comparison indicates:
+
+- Ocean warming of 0.433°C.
+- Arctic sea ice extent loss of 2.96 million km².
+- A 32.3% reduction in mean Arctic sea ice extent.
+- A 23.1% reduction in mean Arctic sea ice area.
+
+An additional comparison of the complete ocean temperature record identified warming of 0.560°C between the 1850–1879 and 1996–2025 averaging periods.
+
+![Historical climate comparison using equal 30-year observational periods.](results/figures/11_historical_30year_comparison.png){fig-align="center" width="100%"}
+
+### Modern Satellite-Era Climate Trends
+
+During 1979–2025, global ocean temperatures increased at a rate of 0.132°C per decade, while September Arctic sea ice extent declined by approximately 761,000 km² per decade.
+
+Both trends remained statistically significant after adjusting for autocorrelation.
+
+| Variable                  |      Decadal trend | HAC-adjusted p-value |
+|---------------------------|-------------------:|---------------------:|
+| Ocean temperature anomaly |           +0.132°C |         3.53 × 10⁻¹² |
+| Arctic sea ice extent     | -0.761 million km² |         1.13 × 10⁻¹⁸ |
+
+Quadratic regression also identified evidence of accelerating ocean warming during the satellite era (adjusted p = 0.00001045).
+
+![Combined ocean warming and Arctic sea ice decline during the modern observational era.](results/figures/03_combined_climate_trends.png){fig-align="center" width="100%"}
+
+### Correlation and Detrended Analysis
+
+The original relationship between global ocean temperature anomalies and September Arctic sea ice extent demonstrated a strong negative correlation.
+
+| Analysis                       | Correlation |       p-value |
+|--------------------------------|------------:|--------------:|
+| Original Pearson correlation   |      -0.775 | 1.557 × 10⁻¹⁰ |
+| Linearly detrended correlation |      +0.193 |         0.194 |
+
+After removing long-term linear trends, the correlation was not statistically significant.
+
+Similarly, a multiple regression model controlling for year and using autocorrelation-adjusted standard errors found no statistically significant independent association between annual global ocean temperature anomalies and September Arctic sea ice extent (p = 0.3207).
+
+These findings suggest that shared temporal trends contribute substantially to the original correlation.
+
+![Original and detrended relationships between global ocean temperatures and Arctic sea ice extent.](results/figures/04_correlation_comparison.png){fig-align="center" width="100%"}
+
+### Recent Climate Changes
+
+Comparison of the earliest and most recent 10-year periods within the modern record identified an increase of 0.507°C in average global ocean temperature anomalies and a 36.5% decrease in average September Arctic sea ice extent.
+
+![Comparison of 1979–1988 and 2016–2025 climate averages.](results/figures/06_historical_recent_comparison.png){fig-align="center" width="100%"}
+
+## Discussion
+
+The historical analysis demonstrates considerable variability in global ocean temperatures and Arctic sea ice extent before the modern satellite-observation era. However, the estimated rates of warming and sea ice decline were substantially greater during the modern period.
+
+The strong agreement between historical and modern sea ice datasets provides complementary evidence of long-term Arctic sea ice decline. Nevertheless, systematic differences in absolute extent and decline rates highlight the importance of maintaining dataset-specific interpretations.
+
+The correlation analysis further demonstrates why time-dependent environmental datasets require careful statistical interpretation. Although global ocean warming and Arctic sea ice decline are strongly associated across the original record, the association is substantially weaker once linear temporal trends are removed.
+
+The absence of a statistically significant time-adjusted relationship in this analysis does not demonstrate that ocean temperatures have no physical influence on sea ice. Global annual ocean temperatures represent a broad spatial and temporal indicator, whereas September Arctic sea ice is influenced by regional ocean temperatures, atmospheric circulation, heat transport, and additional environmental processes.
+
+Future investigations could examine Arctic-specific ocean temperatures, regional sea ice changes, atmospheric conditions, and lagged relationships between climate variables.
+
+## Limitations
+
+Several limitations should be considered when interpreting these results.
+
+- Historical sea ice reconstructions contain greater observational uncertainty than modern satellite-derived records.
+- Historical September 15 measurements are not directly equivalent to modern September monthly averages.
+- Global annual ocean temperatures may not represent regional Arctic ocean temperature variability.
+- The statistical confidence intervals do not explicitly incorporate the full measurement and reconstruction uncertainty of the source datasets.
+- The three-year Newey-West lag represents one selected autocorrelation adjustment rather than an exhaustive sensitivity analysis.
+- The year 1979 is a predefined comparison boundary, not an independently estimated climate change point.
+- Correlation and regression results do not establish causation.
+
+## Conclusion
+
+This study provides a historical and satellite-era statistical assessment of global ocean warming and Arctic sea ice decline.
+
+The results demonstrate statistically significant long-term ocean warming and declining Arctic sea ice extent, with substantially greater estimated rates of change during the modern observational era.
+
+Historical 30-year comparisons identified a 32.3% decline in average September Arctic sea ice extent, while the complete ocean temperature record indicated warming of 0.560°C between the earliest and most recent 30-year averaging periods.
+
+The study also demonstrates the importance of dataset validation, autocorrelation adjustment, and detrending when interpreting long-term environmental relationships.
+
+Collectively, these findings provide a reproducible assessment of historical and modern climate trends using publicly available environmental monitoring data and statistical programming in R.
+
+## Additional Visualizations
+
+### Modern Ocean Warming
+
+![](results/figures/01_global_ocean_warming.png){fig-align="center" width="100%"}
+
+### Modern Arctic Sea Ice Decline
+
+![](results/figures/02_arctic_sea_ice_decline.png){fig-align="center" width="100%"}
+
+### Decadal Climate Trends
+
+![](results/figures/05_decadal_climate_trends.png){fig-align="center" width="100%"}
+
+## Reproducibility
+
+All data cleaning, statistical analysis, and scientific visualizations were conducted using R.
+
+The analytical workflow consists of nine sequential scripts:
+
+1.  `01_download_data.R`
+2.  `02_clean_data.R`
+3.  `03_statistical_analysis.R`
+4.  `04_statistical_validation.R`
+5.  `05_visualizations.R`
+6.  `06_download_historical_data.R`
+7.  `07_clean_historical_data.R`
+8.  `08_historical_statistical_analysis.R`
+9.  `09_historical_visualizations.R`
+
+Primary R packages used include:
+
+- `tidyverse`
+- `ggplot2`
+- `lubridate`
+- `broom`
+- `sandwich`
+- `lmtest`
+- `scales`
+- `patchwork`
+
+All figures were exported at 300 DPI.
+
+```         
+## References {.unnumbered}  Fetterer, F., Knowles, K., Meier, W. N., Savoie, M., Windnagel, A. K., & Stafford, T. (2025). *Sea Ice Index* (G02135, Version 4) [Data set]. National Snow and Ice Data Center. https://doi.org/10.7265/a98x-0f50  National Centers for Environmental Information. (n.d.). *Climate at a Glance: Global time series* [Data set]. National Oceanic and Atmospheric Administration. Retrieved January 2, 2027, from https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/global/time-series  Walsh, J. E., Chapman, W. L., Fetterer, F., & Stewart, J. S. (2019). *Gridded monthly sea ice extent and concentration, 1850 onward* (G10010, Version 2) [Data set]. National Snow and Ice Data Center. https://doi.org/10.7265/jj4s-tq79
+```
+
+```         
+```
