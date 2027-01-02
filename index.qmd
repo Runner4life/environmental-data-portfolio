@@ -1,6 +1,11 @@
 ---
 title: "Environmental Data Analytics Portfolio"
-format: html
+format:
+  html:
+    page-layout: article
+    smooth-scroll: true
+    toc: false
+from: markdown-smart
 ---
 
 # Brandon Bishop
@@ -19,20 +24,20 @@ This project analyzes Virginia stream water quality data with a focus on nitrate
 
 [View the Virginia Stream Water Quality Project](README.html)
 
-------------------------------------------------------------------------
+---
 
-### 2. Ambient Lead Monitoring Near Radford Army Ammunition Plant (2017–2023)
+### 2. Ambient Lead Monitoring Near Radford Army Ammunition Plant (2017&ndash;2023)
 
 This research project examines publicly available EPA ambient lead monitoring observations collected near Radford Army Ammunition Plant in Montgomery County, Virginia.
 
-Using R, I analyzed two monitoring Points of Contact (POCs), evaluated measurement agreement, investigated annual and seasonal concentration patterns, and conducted temporal trend and sensitivity analyses.
+Using R, I analyzed two monitoring series identified by distinct Parameter Occurrence Codes (POCs), evaluated measurement agreement, investigated annual and seasonal concentration patterns, and conducted temporal trend and sensitivity analyses.
 
-The project includes 239 paired sampling dates, statistical comparisons, Bland–Altman analysis, Mann–Kendall trend testing, publication-quality figures, and a comprehensive Quarto research report.
+The project includes 239 paired sampling dates, statistical comparisons, Bland&ndash;Altman analysis, Mann&ndash;Kendall trend testing, publication-quality figures, and a comprehensive Quarto research report.
 
 **Selected findings:**
 
-- Strong positive correlation between monitoring series (Pearson r ≈ 0.954).
-- Mean paired difference of approximately +0.000029 µg/m³.
+- Strong positive correlation between monitoring series (Pearson r &asymp; 0.954).
+- Mean paired difference of approximately +0.000029 &micro;g/m&sup3;.
 - No statistically significant annual monotonic trends identified.
 - Investigation of an influential October 2023 observation through sensitivity analysis.
 
@@ -44,7 +49,7 @@ The project includes 239 paired sampling dates, statistical comparisons, Bland�
 - [View the Interactive Research Homepage](https://runner4life.github.io/raap-lead-air-quality-research/)
 - [View the GitHub Repository and R Scripts](https://github.com/Runner4life/raap-lead-air-quality-research)
 
-------------------------------------------------------------------------
+---
 
 ## Skills Featured
 
@@ -55,7 +60,7 @@ The project includes 239 paired sampling dates, statistical comparisons, Bland�
 - Descriptive and inferential statistics
 - ANOVA and chi-square testing
 - Correlation and agreement analysis
-- Mann–Kendall trend testing and Sen's slope
+- Mann&ndash;Kendall trend testing and Sen's slope
 - Data visualization using ggplot2
 - EPA Air Quality System (AQS) data
 - Reproducible research and scientific reporting
@@ -65,4 +70,4 @@ The project includes 239 paired sampling dates, statistical comparisons, Bland�
 
 This portfolio documents my continued development in environmental data analytics through independent research, academic projects, and applied statistical analysis.
 
-Projects are developed using reproducible workflows, documented methodologies, and publicly available environmental datasets wherever possible.
+Projects are developed using reproducible workflows, documented methodologies, and publicly available environmental datasets, with an emphasis on scientific accuracy, transparency, and effective communication of environmental research findings.
