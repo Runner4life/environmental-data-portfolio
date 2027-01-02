@@ -315,9 +315,10 @@ Primary R packages used include:
 
 All figures were exported at 300 DPI.
 
-```         
-## References {.unnumbered}  Fetterer, F., Knowles, K., Meier, W. N., Savoie, M., Windnagel, A. K., & Stafford, T. (2025). *Sea Ice Index* (G02135, Version 4) [Data set]. National Snow and Ice Data Center. https://doi.org/10.7265/a98x-0f50  National Centers for Environmental Information. (n.d.). *Climate at a Glance: Global time series* [Data set]. National Oceanic and Atmospheric Administration. Retrieved January 2, 2027, from https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/global/time-series  Walsh, J. E., Chapman, W. L., Fetterer, F., & Stewart, J. S. (2019). *Gridded monthly sea ice extent and concentration, 1850 onward* (G10010, Version 2) [Data set]. National Snow and Ice Data Center. https://doi.org/10.7265/jj4s-tq79
-```
+## References {.unnumbered}
 
-```         
-```
+Fetterer, F., Knowles, K., Meier, W. N., Savoie, M., Windnagel, A. K., & Stafford, T. (2025). *Sea Ice Index* (G02135, Version 4) [Data set]. National Snow and Ice Data Center. https://doi.org/10.7265/a98x-0f50
+
+National Centers for Environmental Information. (n.d.). *Climate at a Glance: Global time series* [Data set]. National Oceanic and Atmospheric Administration. Retrieved January 2, 2027, from https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/global/time-series
+
+Walsh, J. E., Chapman, W. L., Fetterer, F., & Stewart, J. S. (2019). *Gridded monthly sea ice extent and concentration, 1850 onward* (G10010, Version 2) [Data set]. National Snow and Ice Data Center. https://doi.org/10.7265/jj4s-tq79
