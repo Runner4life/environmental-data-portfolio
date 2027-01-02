@@ -51,6 +51,32 @@ The project includes 239 paired sampling dates, statistical comparisons, Bland&n
 
 ---
 
+---
+
+### 3. Global Ocean Warming and Arctic Sea Ice Decline (1850–2025)
+
+This research investigates 176 years of global ocean temperature 
+observations alongside historical and satellite-era Arctic sea ice 
+records. The analysis examines long-term warming, declining sea ice 
+extent, changing climate trend rates, and relationships between ocean 
+temperatures and Arctic sea ice coverage.
+
+**Key findings:**
+
+- Modern ocean warming of 0.132°C per decade.
+- Modern Arctic sea ice extent loss of approximately 761,000 km² per decade.
+- A 32.3% reduction in historical Arctic sea ice extent between 
+  early and recent 30-year averages.
+- Evidence of significantly greater warming and sea ice loss rates 
+  during the modern observational era.
+
+**Skills demonstrated:** Historical climate reconstruction analysis, 
+time series analysis, linear and quadratic regression, detrended 
+correlation, autocorrelation-adjusted statistical testing, data 
+validation, and scientific visualization in R.
+
+[View the Ocean Warming and Arctic Sea Ice Research Project](ocean-warming-sea-ice.html)
+
 ## Skills Featured
 
 - R and RStudio
